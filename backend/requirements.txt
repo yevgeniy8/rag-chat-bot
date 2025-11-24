@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+SQLAlchemy
+python-multipart
+passlib[bcrypt]
+PyJWT
+sentence-transformers
+faiss-cpu
+pypdf
+python-docx
+mammoth
+numpy
+pandas
